@@ -1,4 +1,4 @@
-# LoopHunter
+# LoopHunter [![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=7LD8SPXNF2KH2&no_recurring=0&item_name=Sua+contribui%C3%A7%C3%A3o+ajuda+a+manter+meu+estoque+de+caf%C3%A9+em+dia+%3A%29&currency_code=BRL)
 
 ```
 $$\                                    $$\   $$\                      $$\                         
@@ -13,8 +13,6 @@ $$$$$$$$\\$$$$$$  |\$$$$$$  |$$$$$$$  |$$ |  $$ |\$$$$$$  |$$ |  $$ | \$$$$  |\$
                              $$ |                                                                 
                              \__|
 ```
-
-[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=7LD8SPXNF2KH2&no_recurring=0&item_name=Sua+contribui%C3%A7%C3%A3o+ajuda+a+manter+meu+estoque+de+caf%C3%A9+em+dia+%3A%29&currency_code=BRL)
 
 **LoopHunter** is a high-performance command-line tool written in Rust designed to monitor and detect static routing loops in IPv4 and IPv6 networks.
 
